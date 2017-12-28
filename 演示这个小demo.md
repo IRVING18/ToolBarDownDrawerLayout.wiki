@@ -1,7 +1,1 @@
-ToolBar 上的按钮点击效果
-
-仔细研究的人知道，网易云音乐的UI做的很精致，就拿一个ToolBar为例，上面的每个按钮的点击操作都有各自的效果。这给了用户一个很好的反馈，就是如下的效果：
-
-toolbar_click.gif
-
-上图是在android 5.1系统下的效果图。在6.0上搜索的点击效果有些许改变，其他基本类似；5.0以下点击则都表现出一般选择器的效果。
+https://github.com/IRVING18/ToolBarDownDrawerLayout.wiki.git
